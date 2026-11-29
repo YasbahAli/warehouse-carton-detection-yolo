@@ -1,0 +1,7 @@
+model,test_set,conf_threshold,precision,recall,f1,mAP50,mAP50_95,TP,FP,FN,n_images
+baseline_coco_mapped,public_test,0.05,0.315,0.228,0.265,0.177,0.108,41,89,139,75
+baseline_coco_mapped,oi_official_test,0.05,0.194,0.263,0.223,0.152,0.116,60,250,168,150
+baseline_yoloworld_zeroshot,public_test,0.05,0.458,0.689,0.55,0.625,0.408,124,147,56,75
+baseline_yoloworld_zeroshot,oi_official_test,0.05,0.431,0.768,0.552,0.624,0.49,175,231,53,150
+finetuned_public,public_test,0.35,0.644,0.533,0.584,0.587,0.349,96,53,84,75
+finetuned_public,oi_official_test,0.35,0.619,0.64,0.629,0.63,0.412,146,90,82,150
